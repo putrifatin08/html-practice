@@ -11,7 +11,7 @@ body{
 
 /* 2. HEADER & NAVIGATION BAR */
 header{
-    background-color: #ce147a;
+    background-color: #1e293b;
     color: #ffffff;
     text-align: center;
     padding: 25px 15px;
@@ -51,7 +51,7 @@ section{
 
 h2{
     color: #1e293b;
-    border-bottom: 2px solid #340b28;
+    border-bottom: 2px solid #e2e8f0;
     padding-bottom: 8px
 
 
@@ -80,23 +80,50 @@ table{
 }
 
 th, td{
-    border: 1px solid #c6379f;
+    border: 1px solid #cbd5e1;
     padding: 12px;
     text-align: left;
 
 }
 
 th{
-    background: color #ac0f58;
+    background: color #1e293b;
     
 }
 
 /* 6. FOOTER */
 
 footer{
-    background-color:#ce147a;
-    color:#b7759a
+    background-color:#1e293b;
+    color:#ffffff
+    padding: 15px
     padding: 15px;
     margin-top: 40px;
     
+}
+
+/* ACTIVE NAV LINK, LISTS & EXTERNAL LINKS */
+
+nav a.active{
+    background-color: #3b82f6;
+
+}
+
+h3{
+color:#1e293b;
+margin-top: 18px
+margin-bottom: 8px
+
+}
+
+ul {
+line-height: 1.8;
+padding-left: 22px
+}
+
+.ext-link{
+color: #2563eb;
+font-weight: bold;
+text-decoration: underline;
+
 }
